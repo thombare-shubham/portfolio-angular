@@ -23,24 +23,35 @@ export class AboutComponent {
   aboutData = {
     title: 'About',
     subtitle: 'Me',
-    profession: 'Research-Oriented Software Engineer @ TIFR | AI for Finance',
-    description: `Project Scientific Officer at TIFR architecting high-performance systems with Java/Spring Boot and Microservices for low-latency scientific research, handling 10K+ concurrent requests. Deep expertise in high-scale systems, deep learning in finance, and behavioural economics. Specializing in scalable infrastructure, intelligent decision systems, and human-centred AI for financial applications. Focused on building responsible AI tools that connect economics, behaviour, and real-world finance. Seeking high-impact opportunities in applied AI, fintech, and research-driven financial systems.`,
+    profession: 'Java Full-Stack Developer @ TIFR | Human-Centred Intelligent Systems',
+    description: `Project Scientific Officer at TIFR, building secure, production-grade systems with Java, Spring Boot, Angular and microservices. My background brings together three disciplines: software engineering in practice, psychology with a focus on cognitive psychology, learning and memory, and data science and engineering, which I am now pursuing at BITS Pilani. I connect them around one goal: understanding how people think, learn and behave, so that the systems we build become not only more intelligent, but more humanistic.`,
+    vision: {
+      title: 'My Approach',
+      steps: [
+        { title: 'Understand', description: 'Study how people attend, learn and remember, and where systems add friction or cognitive load.' },
+        { title: 'Model', description: 'Use data science to capture behaviour and learning patterns as data and models.' },
+        { title: 'Build', description: 'Engineer those insights into secure, scalable full-stack systems that people rely on.' }
+      ]
+    },
     corePillars: [
-      { name: 'High-Scale Systems', description: 'Architecting robust, scalable, and high-performance systems for real-world impact.' },
-      { name: 'Deep Learning in Finance', description: 'Exploring AI-driven approaches for financial intelligence and decision support.' },
-      { name: 'Behavioural Economics & Decision Science', description: 'Understanding behaviour and cognition to design more human-centred intelligent systems.' }
+      { name: 'Full-Stack Engineering', description: 'Building reliable, secure and scalable systems with Java, Spring Boot and Angular.' },
+      { name: 'Cognition & Behaviour', description: 'Applying cognitive psychology (attention, learning and memory) to understand the people who use our systems.' },
+      { name: 'Data Science & Engineering', description: 'Turning behavioural and system data into pipelines and models that help software learn and adapt.' }
     ],
     researchInterests: [
-      'Deep Learning for Finance',
-      'Behavioural Economics',
       'Human-Centred AI',
-      'Decision Intelligence',
-      'Responsible AI in Financial Systems'
+      'Cognitive Modelling',
+      'Learning & Memory',
+      'Human–Computer Interaction',
+      'Adaptive & Personalised Systems',
+      'Machine Learning'
     ],
     targetOpportunities: [
-      'Applied AI & Machine Learning',
-      'Behavioural Finance',
-      'Decision Systems for Finance'
+      'Java Full-Stack Engineering',
+      'Human-Centred AI Systems',
+      'Data Science & Engineering',
+      'Learning & EdTech Platforms',
+      'Research Engineering'
     ],
     skillCategories: [
       {
@@ -67,6 +78,11 @@ export class AboutComponent {
         label: 'Testing & Core CS:',
         value: 'JUnit, Data Structures & Algorithms, Log4j2, JasperReports',
         icon: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>'
+      },
+      {
+        label: 'Data Science & ML:',
+        value: 'Python, TensorFlow, Keras',
+        icon: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>'
       }
     ],
     certifications: [

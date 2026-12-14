@@ -8,6 +8,22 @@
   </div>
 
   <div class="container about__block" appReveal>
+    <h3 class="eyebrow">{{ aboutData.vision.title }}</h3>
+    <p class="about__statement">
+      Understanding behaviour and cognition to design more
+      <span class="accent">human-centred intelligent systems</span>, and to make computer systems more
+      intelligent and more <span class="accent">humanistic</span>.
+    </p>
+    <ol class="num-list">
+      <li *ngFor="let step of aboutData.vision.steps; let i = index" class="num-row">
+        <span class="num-row__num mono">{{ i + 1 | number: '2.0' }}</span>
+        <h4 class="h3 num-row__title">{{ step.title }}</h4>
+        <p class="num-row__body">{{ step.description }}</p>
+      </li>
+    </ol>
+  </div>
+
+  <div class="container about__block" appReveal>
     <h3 class="eyebrow">Core Pillars</h3>
     <div class="about__cards">
       <article *ngFor="let pillar of aboutData.corePillars" class="card about__card">

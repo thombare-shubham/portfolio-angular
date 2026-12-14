@@ -21,6 +21,14 @@
   gap: 32px;
 }
 
+// Featured mission statement: large, sentence case so a full sentence stays readable.
+.about__statement {
+  max-width: 34ch;
+  font: 700 clamp(1.5rem, 3.2vw, 2.5rem)/1.25 var(--f-display);
+  letter-spacing: -.02em;
+  color: var(--c-text);
+}
+
 .about__cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
