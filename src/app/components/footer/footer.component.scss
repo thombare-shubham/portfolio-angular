@@ -1,5 +1,6 @@
 .footer {
-  padding: 120px 0 24px;
+  // Bottom padding keeps the copyright row clear of the floating nav.
+  padding: 120px 0 var(--nav-clearance);
   background: var(--c-footer);
   color: var(--c-text-muted);
 }

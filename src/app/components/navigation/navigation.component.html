@@ -1,14 +1,14 @@
 <nav class="nav" [class.open]="menuOpen" aria-label="Primary">
-  <div class="nav__inner container">
-    <a href="#hero" class="nav__logo" (click)="closeMenu()">Shubham Thombare</a>
-    <button class="nav__toggle" type="button" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen"
-      aria-controls="nav-links" aria-label="Toggle navigation menu">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-    <div class="nav__links" id="nav-links">
-      <a *ngFor="let link of navLinks" [href]="link.href" (click)="closeMenu()" class="nav__link">{{ link.name }}</a>
-    </div>
+  <div class="nav__links" id="nav-links">
+    <a *ngFor="let link of navLinks" [href]="link.href" (click)="closeMenu()" class="nav__link">{{ link.name }}</a>
   </div>
+  <button class="nav__toggle" type="button" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen"
+    aria-controls="nav-links" aria-label="Toggle navigation menu">
+    <span class="nav__bars" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+    Menu
+  </button>
 </nav>

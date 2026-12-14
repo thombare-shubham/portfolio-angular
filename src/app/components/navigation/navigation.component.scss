@@ -1,63 +1,80 @@
+// Floating pill, always visible at the bottom centre of the viewport.
 .nav {
-  position: absolute;
-  inset: 0 0 auto;
-  z-index: 10;
-  padding-block: 28px;
-  background: transparent;
-}
-
-.nav__inner {
-  position: relative;
+  position: fixed;
+  inset-inline: 0;
+  bottom: max(20px, env(safe-area-inset-bottom));
+  z-index: 100;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-}
-
-.nav__logo {
-  font: 900 1.5rem/1 var(--f-display);
-  text-transform: uppercase;
-  letter-spacing: -.02em;
-  color: var(--c-text);
+  width: max-content;
+  max-width: calc(100% - 2 * var(--gutter));
+  margin-inline: auto;
+  padding: 6px;
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-pill);
+  background: var(--c-nav-bg);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  animation: nav-in .6s var(--ease) both;
 }
 
 .nav__links {
   display: flex;
-  gap: clamp(20px, 2.4vw, 32px);
+  gap: 2px;
 }
 
 .nav__link {
-  font: 400 16px/1.2 var(--f-body);
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  font: 400 16px/1 var(--f-body);
+  white-space: nowrap;
   color: var(--c-text);
-  transition: color .25s var(--ease);
+  transition: color .25s var(--ease), background-color .25s var(--ease);
 
   &:hover {
+    background: var(--c-surface);
     color: var(--c-green);
   }
 }
 
 .nav__toggle {
   display: none;
-  flex-direction: column;
-  gap: 5px;
-  padding: 10px;
-  border: 1px solid var(--c-border);
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border: 0;
   border-radius: var(--radius-pill);
   background: transparent;
+  color: var(--c-text);
+  font: 700 1rem/1 var(--f-display);
+  text-transform: uppercase;
   cursor: pointer;
+}
+
+.nav__bars {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 
   span {
-    width: 22px;
+    width: 18px;
     height: 2px;
     border-radius: 2px;
-    background: var(--c-text);
+    background: currentColor;
     transition: transform .25s var(--ease), opacity .25s var(--ease);
   }
 }
 
-@media (max-width: 1024px) {
+@keyframes nav-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+@media (max-width: 768px) {
   .nav__toggle {
-    display: flex;
+    display: inline-flex;
   }
 
   .nav__links {
@@ -67,42 +84,44 @@
   .open {
     .nav__links {
       position: absolute;
-      top: calc(100% + 12px);
-      inset-inline: 0;
+      bottom: calc(100% + 10px);
+      left: 50%;
       display: flex;
       flex-direction: column;
-      gap: 0;
-      padding: 8px 20px;
+      min-width: 220px;
+      padding: 8px;
       border: 1px solid var(--c-border);
       border-radius: var(--radius);
       background: var(--c-bg);
+      transform: translateX(-50%);
     }
 
     .nav__link {
-      padding: 14px 0;
-
-      & + .nav__link {
-        border-top: 1px solid var(--c-border);
-      }
+      padding: 14px 16px;
+      text-align: center;
     }
 
-    .nav__toggle span:nth-child(1) {
-      transform: translateY(7px) rotate(45deg);
+    .nav__bars span:nth-child(1) {
+      transform: translateY(6px) rotate(45deg);
     }
 
-    .nav__toggle span:nth-child(2) {
+    .nav__bars span:nth-child(2) {
       opacity: 0;
     }
 
-    .nav__toggle span:nth-child(3) {
-      transform: translateY(-7px) rotate(-45deg);
+    .nav__bars span:nth-child(3) {
+      transform: translateY(-6px) rotate(-45deg);
     }
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .nav {
+    animation: none;
+  }
+
   .nav__link,
-  .nav__toggle span {
+  .nav__bars span {
     transition: none;
   }
 }

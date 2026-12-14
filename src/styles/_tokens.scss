@@ -22,6 +22,8 @@
   --c-border-ink: rgba(30, 29, 87, .3);
   --c-surface-ink: rgba(30, 29, 87, .06);
 
+  --c-nav-bg: rgba(16, 16, 16, .78);
+
   --g-hero-overlay: linear-gradient(180deg, rgba(1, 1, 1, .55), rgba(1, 1, 1, .35) 40%, #010101);
 
   --f-display: 'Outfit', system-ui, sans-serif;
@@ -42,5 +44,6 @@
   --section-gap: 80px;
   --radius: 16px;
   --radius-pill: 999px;
+  --nav-clearance: 104px; // space kept free under page content for the floating nav
   --ease: cubic-bezier(.2, .7, .2, 1);
 }
