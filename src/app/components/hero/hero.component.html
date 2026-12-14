@@ -1,15 +1,18 @@
 <section id="hero" class="hero">
-  <div class="container">
+  <div class="hero__inner container">
     <div class="hero__text" appReveal>
       <h1 class="display">
         <span class="hero__line">Hello,</span>
-        I am
-        <!-- Decorative: the name is already in the heading text. -->
-        <img class="hero__avatar" [src]="profileImage" alt="" width="400" height="200" fetchpriority="high">
-        <span class="accent">Shubham</span>
+        <span class="hero__line">I am</span>
+        <span class="hero__line accent">Shubham</span>
       </h1>
       <p class="eyebrow">Java Full-Stack Engineer | Cognitive Psychology | Data Science</p>
       <a href="#projects" class="btn">Explore My Work</a>
+    </div>
+    <div class="hero__photo" appReveal>
+      <div class="hero__frame">
+        <img [src]="profileImage" alt="Shubham Thombare" width="720" height="900" fetchpriority="high">
+      </div>
     </div>
   </div>
 </section>

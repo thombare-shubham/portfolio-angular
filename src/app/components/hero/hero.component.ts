@@ -11,6 +11,6 @@ import { RevealDirective } from '../../directives/reveal.directive';
 })
 export class HeroComponent {
   leafIndices = Array.from({ length: 10 }, (_, i) => i + 1);
-  // 400×200 face crop of 1DSC_5950.jpg, shown as a pill inside the headline.
-  profileImage = 'assets/images/profile-avatar.webp';
+  // 720×900 WebP cut from 1DSC_5950.jpg (4:5 crop, watermark kept whole).
+  profileImage = 'assets/images/profile-hero.webp';
 }
