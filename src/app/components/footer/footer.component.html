@@ -1,8 +1,6 @@
-<section id="footer">
-  <div class="footer container">
-    <div class="brand">
-      <h1><span>S</span>hubham <span>T</span>hombare</h1>
-    </div>
+<footer id="footer" class="footer">
+  <div class="container footer__inner" appReveal>
+    <p class="footer__brand"><span class="accent">S</span>hubham <span class="accent">T</span>hombare</p>
     <!--<div class="social-icon">
       <div class="social-item" *ngFor="let link of socialLinks">
         <a [href]="link.url" target="_blank" [attr.aria-label]="link.alt" class="social-link">
@@ -19,6 +17,9 @@
         </a>
       </div>
     </div> -->
-    <p>Copyright &#64; {{ year }} Shubham Thombare. All rights reserved.</p>
+    <div class="footer__bottom">
+      <p>Copyright &#64; {{ year }} Shubham Thombare. All rights reserved.</p>
+      <p class="mono">Full Stack Engineer | AI for Finance | Behavioural Economics</p>
+    </div>
   </div>
-</section>
+</footer>
