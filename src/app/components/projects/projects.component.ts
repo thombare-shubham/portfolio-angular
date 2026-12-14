@@ -15,7 +15,7 @@ export class ProjectsComponent {
       id: 1,
       company: 'Tata Institute of Fundamental Research (TIFR), Mumbai',
       role: 'Project Scientific Officer(C)',
-      period: 'Jan 2024 - Present',
+      period: 'Jul 2024 - Present',
       subtitle: 'Java Full-Stack Developer',
       description: [
         'Built production-ready secrets management solution using Spring Boot and Hashicorp Vault, AppRole authentication with automated token lifecycle management, versioned secrets storage, role-based access policies.',
