@@ -12,9 +12,8 @@
   padding: 6px;
   border: 1px solid var(--c-border);
   border-radius: var(--radius-pill);
-  background: var(--c-nav-bg);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
+  // --c-green-dark, not --c-green: light text on --c-green fails AA contrast.
+  background: var(--c-green-dark);
   animation: nav-in .6s var(--ease) both;
 }
 
@@ -32,8 +31,8 @@
   transition: color .25s var(--ease), background-color .25s var(--ease);
 
   &:hover {
-    background: var(--c-surface);
-    color: var(--c-green);
+    background: var(--c-lime);
+    color: var(--c-ink-deep);
   }
 }
 
@@ -92,7 +91,7 @@
       padding: 8px;
       border: 1px solid var(--c-border);
       border-radius: var(--radius);
-      background: var(--c-bg);
+      background: var(--c-green-dark);
       transform: translateX(-50%);
     }
 
