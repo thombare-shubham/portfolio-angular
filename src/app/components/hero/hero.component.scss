@@ -30,17 +30,50 @@
   display: block;
 }
 
+// Arch-shaped portrait (echoes the pill buttons and nav) on an offset green backplate.
 .hero__photo {
+  --plate-offset: 18px;
+  // Semicircular top on a 4:5 box: 50% of the width equals 40% of the height.
+  --arch: 50% 50% var(--radius) var(--radius) / 40% 40% var(--radius) var(--radius);
+
+  position: relative;
+  isolation: isolate;
   width: clamp(200px, 26vw, 340px);
+  margin: 0 var(--plate-offset) var(--plate-offset) 0;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: var(--arch);
+    background: var(--c-green-dark);
+    transform: translate(var(--plate-offset), var(--plate-offset));
+  }
+}
+
+.hero__frame {
+  position: relative;
   aspect-ratio: 4 / 5;
   overflow: hidden;
   border: 1px solid var(--c-border);
-  border-radius: var(--radius);
+  border-radius: var(--arch);
 
   img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    // Tones down the warm orange background so it sits with the dark/green palette.
+    filter: saturate(.75) contrast(1.05);
+  }
+
+  // Fades the bottom of the photo into the dark hero.
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--g-photo-fade);
+    pointer-events: none;
   }
 }
 
@@ -55,7 +88,9 @@
   }
 
   .hero__photo {
+    --plate-offset: 12px;
+
     order: -1;
-    width: 180px;
+    width: min(60vw, 260px);
   }
 }

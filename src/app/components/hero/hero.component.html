@@ -10,7 +10,9 @@
       <a href="#projects" class="btn">Explore My Work</a>
     </div>
     <div class="hero__photo" appReveal>
-      <img [src]="profileImage" alt="Shubham Thombare">
+      <div class="hero__frame">
+        <img [src]="profileImage" alt="Shubham Thombare" width="720" height="900" fetchpriority="high">
+      </div>
     </div>
   </div>
 </section>
