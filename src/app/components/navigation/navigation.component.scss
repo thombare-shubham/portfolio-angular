@@ -31,8 +31,16 @@
   transition: color .25s var(--ease), background-color .25s var(--ease);
 
   &:hover {
+    background: var(--c-shade);
+    color: var(--c-text);
+  }
+
+  // Current section
+  &.active,
+  &.active:hover {
     background: var(--c-lime);
     color: var(--c-ink-deep);
+    font-weight: 700;
   }
 }
 
