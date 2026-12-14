@@ -18,6 +18,7 @@ export class ProjectsComponent {
       period: 'Jul 2024 - Present',
       subtitle: 'Java Full-Stack Developer',
       description: [
+        'Led a full-stack platform upgrade, moving Spring Boot microservices from 3.2 to 4.1 and the Angular frontend from v18 to v22 on Node.js 24, to bring end-of-support runtimes back under security patching.',
         'Built production-ready secrets management solution using Spring Boot and Hashicorp Vault, AppRole authentication with automated token lifecycle management, versioned secrets storage, role-based access policies.',
         'Worked as lead developer on migration of a portal for maintaining researchers data from JSP to Angular, Spring boot.',
         'Designed and implemented a ticketing system with Angular + Spring Boot, reducing resolution time by 25%. Integrated OAuth2 with JWT authentication & caching, improving security and retrieval speed by 20%',
@@ -33,26 +34,38 @@ export class ProjectsComponent {
     },
     {
       id: 2,
-      company: 'Infosys limited',
+      company: 'Infosys Limited',
       role: 'Senior Systems Engineer',
-      period: 'Sep 2021 - Jun 2024',
-      subtitle: 'Java/SpringBoot Developer & Magento Developer',
+      period: 'Oct 2023 - Jun 2024',
+      subtitle: 'Java Developer',
       description: [
         'Resolved IBM MQ logging issues by optimizing WebLogic/JMS configs (accuracy +30%).',
         'Fixed telecom module mismatches, reducing order errors by 15%.',
         'Migrated Log4j1 → Log4j2, mitigating security vulnerabilities.',
         'Automated tasks via shell scripting, cutting manual interventions by 20%.',
-        'Managed deployments during tech refresh, ensuring 100% uptime.',
-        'Developed Azure-authenticated Redis cache components, reducing data retrieval time by 18%.',
-        'Enhanced application functionality, boosting system responsiveness by 15%.',
-        'Optimized Magento components for a US e-commerce client, increasing site engagement by 10%.'
+        'Managed deployments during tech refresh, ensuring 100% uptime.'
       ],
-      technologies: ['Java', 'Spring Boot', 'Microservices', 'Oracle SQL', 'Magento', 'PHP'],
+      technologies: ['Java', 'Spring Boot', 'Microservices', 'Oracle SQL', 'IBM MQ', 'Log4j2'],
       image: '/img/avi-richards-Z3ownETsdNQ-unsplash.jpg',
       icon: '/icons/angular.svg'
     },
     {
       id: 3,
+      company: 'Infosys Limited',
+      role: 'Systems Engineer',
+      period: 'Sep 2021 - Oct 2023',
+      subtitle: 'Java/SpringBoot Developer & Magento Developer',
+      description: [
+        'Developed Azure-authenticated Redis cache components, reducing data retrieval time by 18%.',
+        'Enhanced application functionality, boosting system responsiveness by 15%.',
+        'Optimized Magento components for a US e-commerce client, increasing site engagement by 10%.'
+      ],
+      technologies: ['Java', 'Spring Boot', 'Redis', 'Microsoft Azure', 'Magento', 'PHP'],
+      image: '/img/avi-richards-Z3ownETsdNQ-unsplash.jpg',
+      icon: '/icons/angular.svg'
+    },
+    {
+      id: 4,
       company: 'GitHub Projects',
       role: 'Open Source Contributor',
       period: 'Ongoing',
