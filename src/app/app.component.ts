@@ -5,6 +5,7 @@ import { HeroComponent } from './components/hero/hero.component';
 import { MarqueeComponent } from './components/marquee/marquee.component';
 import { AboutComponent } from './components/about/about.component';
 import { ProjectsComponent } from './components/projects/projects.component';
+import { EducationComponent } from './components/education/education.component';
 import { PublicationsComponent } from './components/publications/publications.component';
 import { AwardsComponent } from './components/awards/awards.component';
 import { ContactComponent } from './components/contact/contact.component';
@@ -20,6 +21,7 @@ import { FooterComponent } from './components/footer/footer.component';
     MarqueeComponent,
     AboutComponent,
     ProjectsComponent,
+    EducationComponent,
     PublicationsComponent,
     AwardsComponent,
     ContactComponent,

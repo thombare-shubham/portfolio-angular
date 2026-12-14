@@ -9,16 +9,17 @@ import { CommonModule } from '@angular/common';
   styleUrl: './marquee.component.scss'
 })
 export class MarqueeComponent {
-  // Core technologies, taken from the skills listed in the About section.
+  // Engineering, data and psychology, taken from the About section.
   items = [
     'Java',
     'Spring Boot',
-    'Spring AI',
-    'Hibernate',
-    'Microservices',
     'Angular',
+    'Microservices',
+    'Cognitive Psychology',
+    'Python',
+    'Machine Learning',
+    'Data Science',
     'TypeScript',
-    'Oracle',
     'PostgreSQL',
     'Redis',
     'Docker',

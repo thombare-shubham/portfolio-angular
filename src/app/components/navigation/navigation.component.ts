@@ -16,6 +16,7 @@ export class NavigationComponent implements OnDestroy {
     { name: 'Home', href: '#hero' },
     { name: 'About', href: '#about' },
     { name: 'Experience', href: '#projects' },
+    { name: 'Education', href: '#education' },
     { name: 'Publications', href: '#publications' },
     { name: 'Awards', href: '#awards' },
     { name: 'Contact', href: '#contact' }

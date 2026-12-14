@@ -1,0 +1,33 @@
+.edu__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 24px;
+}
+
+.edu__card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 32px;
+}
+
+.edu__period {
+  color: var(--c-green-soft);
+}
+
+.edu__institution {
+  font-weight: 700;
+}
+
+.edu__label {
+  margin-right: 6px;
+  font-size: var(--fs-small);
+  text-transform: uppercase;
+  color: var(--c-green-soft);
+}
+
+@media (max-width: 768px) {
+  .edu__card {
+    padding: 24px;
+  }
+}

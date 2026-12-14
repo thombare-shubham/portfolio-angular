@@ -1,0 +1,17 @@
+<section id="education" class="section section--dark">
+  <div class="container" appReveal>
+    <h2 class="h2">Education</h2>
+  </div>
+
+  <div class="container edu__grid" appReveal>
+    <article *ngFor="let item of education" class="card edu__card">
+      <p class="mono edu__period">{{ item.period }}</p>
+      <h3 class="h4">{{ item.degree }}</h3>
+      <p class="edu__institution">{{ item.institution }}</p>
+      <p *ngIf="item.focus" class="muted">
+        <span class="mono edu__label">Focus</span> {{ item.focus }}
+      </p>
+      <p *ngIf="item.status || item.note" class="muted">{{ item.status || item.note }}</p>
+    </article>
+  </div>
+</section>
