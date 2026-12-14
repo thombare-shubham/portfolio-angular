@@ -21,6 +21,8 @@
   -webkit-mask-composite: source-in;
   mask-image: var(--mask-fade-left), var(--mask-fade-bottom);
   mask-composite: intersect;
+  // Entrance: fades in from blurred to sharp...
+  animation: hero-focus-in 1.2s var(--ease) both;
 
   img {
     width: 100%;
@@ -30,6 +32,8 @@
     // Monochrome by default; colour is revealed on hover (desktop) or once after load (touch).
     filter: grayscale(1) contrast(1.1) brightness(.9);
     transition: filter .8s var(--ease);
+    // ...while the photo settles from a slight zoom.
+    animation: hero-zoom-in 1.2s var(--ease) both;
   }
 
   // Dark-green tint over the monochrome photo, keeping its light and shade.
@@ -70,12 +74,25 @@
 @media (hover: none) {
   .hero__media {
     img {
-      animation: hero-colour-img 1.4s var(--ease) .9s forwards;
+      animation: hero-zoom-in 1.2s var(--ease) both, hero-colour-img 1.4s var(--ease) .9s forwards;
     }
 
     &::after {
       animation: hero-colour-tint 1.4s var(--ease) .9s forwards;
     }
+  }
+}
+
+@keyframes hero-focus-in {
+  from {
+    opacity: 0;
+    filter: blur(16px);
+  }
+}
+
+@keyframes hero-zoom-in {
+  from {
+    transform: scale(1.06);
   }
 }
 
@@ -91,8 +108,9 @@
   }
 }
 
-// Reduced motion: no fades; touch screens simply show the colour photo.
+// Reduced motion: no entrance or fades; touch screens simply show the colour photo.
 @media (prefers-reduced-motion: reduce) {
+  .hero__media,
   .hero__media img,
   .hero__media::after {
     transition: none;
