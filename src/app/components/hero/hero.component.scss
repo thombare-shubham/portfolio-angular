@@ -1,8 +1,10 @@
 .hero {
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   min-height: 100svh;
-  padding: 302px 0 110px;
+  // Content is centred, so spare height is split evenly instead of piling up above it.
+  // The bottom keeps clear of the floating nav pill.
+  padding: clamp(80px, 10vh, 120px) 0 var(--nav-clearance);
   background: var(--g-hero-overlay), var(--c-bg);
 }
 
@@ -44,7 +46,7 @@
 
 @media (max-width: 768px) {
   .hero {
-    padding: 128px 0 72px;
+    padding-top: 64px;
   }
 
   .hero__inner {
