@@ -1,20 +1,16 @@
-<section id="awards">
-  <div class="container">
-    <h2 class="section-title">Awards & <span>Achievements</span></h2>
-    
-    <div class="awards-carousel">
-      <div class="carousel-wrapper" #carouselWrapper>
-        <div class="awards-track" #awardsTrack [class.animate]="shouldAnimate">
-          <div *ngFor="let award of awards" class="award-card">
-            <div class="award-content">
-              <h3 class="award-title">{{ award.title }}</h3>
-              <p class="award-issuer">{{ award.issuer }}</p>
-              <p class="award-date">{{ award.date }}</p>
-              <p class="award-description">{{ award.description }}</p>
-            </div>
-          </div>
-        </div>
-      </div>
+<section id="awards" class="section section--dark">
+  <div class="container" appReveal>
+    <h2 class="h2">Awards &amp; Achievements</h2>
+  </div>
+
+  <div class="container" #carouselWrapper appReveal>
+    <div class="awards__grid" #awardsTrack>
+      <article *ngFor="let award of awards" class="card awards__card">
+        <p class="mono awards__date">{{ award.date }}</p>
+        <h3 class="h4">{{ award.title }}</h3>
+        <p class="awards__issuer">{{ award.issuer }}</p>
+        <p class="muted">{{ award.description }}</p>
+      </article>
     </div>
   </div>
 </section>
