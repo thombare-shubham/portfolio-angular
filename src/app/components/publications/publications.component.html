@@ -1,0 +1,20 @@
+<section id="publications" class="section section--dark">
+  <div class="container" appReveal>
+    <h2 class="h2">Published Papers</h2>
+  </div>
+
+  <div class="container pubs__grid" appReveal>
+    <article *ngFor="let paper of publications" class="card pubs__card">
+      <p class="mono pubs__meta">
+        {{ paper.journal }} · ISSN {{ paper.issn }}<ng-container *ngIf="paper.year"> · {{ paper.year }}</ng-container>
+      </p>
+      <h3 class="h4">{{ paper.title }}</h3>
+      <p class="muted">{{ paper.description }}</p>
+      <ul class="tags">
+        <li *ngFor="let tech of paper.technologies" class="tag">{{ tech }}</li>
+      </ul>
+      <a *ngIf="paper.link" class="btn btn--ghost pubs__link" [href]="paper.link" target="_blank"
+        rel="noopener noreferrer">Read paper</a>
+    </article>
+  </div>
+</section>

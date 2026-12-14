@@ -15,6 +15,7 @@ export class NavigationComponent {
     { name: 'Home', href: '#hero' },
     { name: 'About', href: '#about' },
     { name: 'Experience', href: '#projects' },
+    { name: 'Publications', href: '#publications' },
     { name: 'Awards', href: '#awards' },
     { name: 'Contact', href: '#contact' }
   ];

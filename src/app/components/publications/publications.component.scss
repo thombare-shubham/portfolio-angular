@@ -1,0 +1,27 @@
+.pubs__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 24px;
+}
+
+.pubs__card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 32px;
+}
+
+.pubs__meta {
+  color: var(--c-green-soft);
+}
+
+.pubs__link {
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .pubs__card {
+    padding: 24px;
+  }
+}

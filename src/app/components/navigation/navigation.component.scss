@@ -23,7 +23,7 @@
 
 .nav__links {
   display: flex;
-  gap: 32px;
+  gap: clamp(20px, 2.4vw, 32px);
 }
 
 .nav__link {
@@ -55,7 +55,7 @@
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
   .nav__toggle {
     display: flex;
   }
