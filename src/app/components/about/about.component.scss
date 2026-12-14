@@ -54,6 +54,7 @@
 
 .about__skill-icon {
   display: inline-flex;
+  flex-shrink: 0;
   color: var(--c-green-soft);
 }
 

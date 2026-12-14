@@ -41,7 +41,10 @@
   font: 800 1rem/1 var(--f-display);
 }
 
+// Only the value may break on narrow screens; the short label stays on one line.
 .contact__label {
+  flex-shrink: 0;
+  white-space: nowrap;
   font-size: var(--fs-small);
   text-transform: uppercase;
 }

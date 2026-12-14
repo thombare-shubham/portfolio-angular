@@ -39,7 +39,7 @@
       <li *ngFor="let skill of aboutData.skillCategories; let i = index" class="num-row">
         <span class="num-row__num mono">{{ i + 1 | number: '2.0' }}</span>
         <h4 class="h3 num-row__title about__skill-title">
-          <span class="about__skill-icon" aria-hidden="true" [innerHTML]="skill.icon"></span>
+          <span class="about__skill-icon" aria-hidden="true" [innerHTML]="skillIcons[i]"></span>
           {{ skill.label }}
         </h4>
         <p class="num-row__body">{{ skill.value }}</p>

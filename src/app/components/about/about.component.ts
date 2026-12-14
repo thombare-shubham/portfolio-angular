@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
 import { RevealDirective } from '../../directives/reveal.directive';
 
 @Component({
@@ -10,6 +11,8 @@ import { RevealDirective } from '../../directives/reveal.directive';
   styleUrl: './about.component.scss'
 })
 export class AboutComponent {
+  private sanitizer = inject(DomSanitizer);
+
   downloadResume() {
     const link = document.createElement('a');
     link.href = 'assets/docs/ShubhamThombareResume.pdf';
@@ -90,4 +93,10 @@ export class AboutComponent {
     ],
     imageUrl: 'assets/images/1DSC_5950.jpg'
   };
+
+  // Angular strips <svg> from [innerHTML]. These icons are fixed strings defined above
+  // (never user input), so they are safe to trust. Built once, not on every change detection.
+  skillIcons: SafeHtml[] = this.aboutData.skillCategories.map((skill) =>
+    this.sanitizer.bypassSecurityTrustHtml(skill.icon)
+  );
 }
