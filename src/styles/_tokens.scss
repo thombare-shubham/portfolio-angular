@@ -24,7 +24,9 @@
   --c-shade: rgba(1, 1, 1, .25); // darkens a coloured surface, e.g. hover on the green nav
 
   --g-hero-overlay: linear-gradient(180deg, rgba(1, 1, 1, .55), rgba(1, 1, 1, .35) 40%, #010101);
-  --g-photo-fade: linear-gradient(180deg, transparent 55%, rgba(1, 1, 1, .45));
+  // Alpha masks (only the opacity matters, not the colour) for fading images into the background.
+  --mask-fade-left: linear-gradient(90deg, transparent, #000 45%);
+  --mask-fade-bottom: linear-gradient(180deg, #000 60%, transparent);
 
   --f-display: 'Outfit', system-ui, sans-serif;
   --f-body: 'Nunito Sans', system-ui, sans-serif;
