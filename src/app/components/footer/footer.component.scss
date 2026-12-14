@@ -1,39 +1,15 @@
 .footer {
   // Bottom padding keeps the copyright row clear of the floating nav.
-  padding: 120px 0 var(--nav-clearance);
+  padding: 28px 0 var(--nav-clearance);
   background: var(--c-footer);
   color: var(--c-text-muted);
-}
-
-.footer__inner {
-  display: flex;
-  flex-direction: column;
-  gap: 80px;
-}
-
-.footer__brand {
-  font: 900 clamp(2.5rem, 8vw, 6rem)/1 var(--f-display);
-  text-transform: uppercase;
-  letter-spacing: -.03em;
-  color: var(--c-text);
 }
 
 .footer__bottom {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   justify-content: space-between;
-  gap: 12px 32px;
-  padding-top: 24px;
-  border-top: 1px solid var(--c-border);
+  gap: 8px 32px;
   font-size: var(--fs-small);
-}
-
-@media (max-width: 768px) {
-  .footer {
-    padding-top: 80px;
-  }
-
-  .footer__inner {
-    gap: 48px;
-  }
 }
