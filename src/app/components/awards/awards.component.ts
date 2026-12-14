@@ -18,9 +18,9 @@ export class AwardsComponent implements AfterViewInit {
   awards = [
     {
       id: 1,
-      title: 'Rise Insta Award',
-      issuer: 'Infosys limited',
-      date: 'December 2023',
+      title: 'RISE INSTA Award',
+      issuer: 'Infosys Limited',
+      date: 'Q2 FY23-24',
       description: 'Awarded recognition for identifying and resolving a long-standing issue within the clients billing module, significantly enhancing system functionality and overall client satisfaction.'
     }
   ];
