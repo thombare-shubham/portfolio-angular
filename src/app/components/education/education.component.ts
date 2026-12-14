@@ -18,7 +18,7 @@ export class EducationComponent {
       status: 'Currently pursuing'
     },
     {
-      degree: 'M.A.,Psychology',
+      degree: 'M.A., Psychology',
       institution: 'IGNOU',
       period: '2024 – 2026',
       focus: 'Cognitive psychology, learning and memory'
