@@ -1,0 +1,46 @@
+// Forge design tokens. Every colour, font and size used in the app comes from here.
+:root {
+  --c-bg: #09091a;
+  --c-bg-deep: #010101;
+  --c-footer: #101010;
+  --c-surface: rgba(255, 255, 255, .06);
+  --c-light: #ebf7ef;
+  --c-text: #f5fbf7;
+  --c-text-muted: #a8a8a8;
+  --c-text-dim: #666;
+  --c-border: rgba(237, 237, 237, .2);
+  --c-green: #35ac5b;
+  --c-green-dark: #288144;
+  --c-green-mid: #309b52;
+  --c-green-soft: #72c58c;
+  --c-lime: #c6ff56;
+  --c-mint: #00ffb2;
+  --c-ink: #1e1d57;
+  --c-ink-deep: #171641;
+
+  // Additions for light sections: the default border/surface are white-based and vanish on --c-light.
+  --c-border-ink: rgba(30, 29, 87, .3);
+  --c-surface-ink: rgba(30, 29, 87, .06);
+
+  --g-hero-overlay: linear-gradient(180deg, rgba(1, 1, 1, .55), rgba(1, 1, 1, .35) 40%, #010101);
+
+  --f-display: 'Outfit', system-ui, sans-serif;
+  --f-body: 'Nunito Sans', system-ui, sans-serif;
+  --f-mono: 'DM Mono', ui-monospace, monospace;
+
+  --fs-hero: clamp(3rem, 6.6vw, 5.95rem);
+  --fs-h2: clamp(2.25rem, 4.7vw, 4.25rem);
+  --fs-h3: 2rem;
+  --fs-h4: 1.5rem;
+  --fs-tag: 1.125rem;
+  --fs-body: 1.125rem;
+  --fs-small: .875rem;
+
+  --container: 1200px;
+  --gutter: clamp(20px, 4vw, 40px);
+  --section-y: 80px;
+  --section-gap: 80px;
+  --radius: 16px;
+  --radius-pill: 999px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
