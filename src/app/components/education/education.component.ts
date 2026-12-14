@@ -18,7 +18,7 @@ export class EducationComponent {
       status: 'Currently pursuing'
     },
     {
-      degree: 'M.A., Clinical Psychology',
+      degree: 'M.A.,Psychology',
       institution: 'IGNOU',
       period: '2024 – 2026',
       focus: 'Cognitive psychology, learning and memory'
@@ -27,7 +27,6 @@ export class EducationComponent {
       degree: 'B.E., Computer Engineering',
       institution: 'Savitribai Phule Pune University',
       period: '2017 – 2021',
-      note: 'CGPA 7.85'
     }
   ];
 }
