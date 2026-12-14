@@ -22,11 +22,6 @@ export class EducationComponent {
       institution: 'IGNOU',
       period: '2024 – 2026',
       focus: 'Cognitive psychology, learning and memory'
-    },
-    {
-      degree: 'B.E., Computer Engineering',
-      institution: 'Savitribai Phule Pune University',
-      period: '2017 – 2021',
     }
   ];
 }
