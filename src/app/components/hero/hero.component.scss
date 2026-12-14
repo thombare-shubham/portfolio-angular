@@ -1,33 +1,18 @@
 .hero {
-  position: relative;
-  isolation: isolate;
   display: flex;
   align-items: center;
   min-height: 100svh;
-  overflow: hidden;
   // Content is centred, so spare height is split evenly instead of piling up above it.
   // The bottom keeps clear of the floating nav pill.
   padding: clamp(80px, 10vh, 120px) 0 var(--nav-clearance);
   background: var(--g-hero-overlay), var(--c-bg);
 }
 
-// Edge-to-edge portrait on the right half, fading into the dark on its left and bottom edges.
-.hero__media {
-  position: absolute;
-  inset: 0 0 0 auto;
-  z-index: -1;
-  width: 55%;
-  -webkit-mask-image: var(--mask-fade-left), var(--mask-fade-bottom);
-  -webkit-mask-composite: source-in;
-  mask-image: var(--mask-fade-left), var(--mask-fade-bottom);
-  mask-composite: intersect;
-
-  img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: 50% 15%;
-  }
+.hero__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 48px;
 }
 
 .hero__text {
@@ -35,7 +20,6 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 24px;
-  max-width: 55%;
 
   .btn {
     margin-top: 8px;
@@ -46,27 +30,67 @@
   display: block;
 }
 
-// Phones: the photo becomes a full-width band at the top; the text overlaps its faded bottom.
+// Arch-shaped portrait (echoes the pill buttons and nav) on an offset green backplate.
+.hero__photo {
+  --plate-offset: 18px;
+  // Semicircular top on a 4:5 box: 50% of the width equals 40% of the height.
+  --arch: 50% 50% var(--radius) var(--radius) / 40% 40% var(--radius) var(--radius);
+
+  position: relative;
+  isolation: isolate;
+  width: clamp(200px, 26vw, 340px);
+  margin: 0 var(--plate-offset) var(--plate-offset) 0;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: var(--arch);
+    background: var(--c-green-dark);
+    transform: translate(var(--plate-offset), var(--plate-offset));
+  }
+}
+
+.hero__frame {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: 1px solid var(--c-border);
+  border-radius: var(--arch);
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    // Tones down the warm orange background so it sits with the dark/green palette.
+    filter: saturate(.75) contrast(1.05);
+  }
+
+  // Fades the bottom of the photo into the dark hero.
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--g-photo-fade);
+    pointer-events: none;
+  }
+}
+
 @media (max-width: 768px) {
   .hero {
-    flex-direction: column;
-    align-items: stretch;
-    padding: 0 0 var(--nav-clearance);
+    padding-top: 64px;
   }
 
-  .hero__media {
-    position: relative;
-    width: 100%;
-    height: 58svh;
-    -webkit-mask-image: var(--mask-fade-bottom);
-    mask-image: var(--mask-fade-bottom);
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
   }
 
-  .hero__content {
-    margin-top: -14svh;
-  }
+  .hero__photo {
+    --plate-offset: 12px;
 
-  .hero__text {
-    max-width: none;
+    order: -1;
+    width: min(60vw, 260px);
   }
 }

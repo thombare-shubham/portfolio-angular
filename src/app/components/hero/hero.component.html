@@ -1,10 +1,5 @@
 <section id="hero" class="hero">
-  <div class="hero__media" appReveal>
-    <img [src]="profileImage.src" [attr.srcset]="profileImage.srcset" sizes="(max-width: 768px) 100vw, 55vw"
-      alt="Shubham Thombare" width="1200" height="1351" fetchpriority="high">
-  </div>
-
-  <div class="hero__content container">
+  <div class="hero__inner container">
     <div class="hero__text" appReveal>
       <h1 class="display">
         <span class="hero__line">Hello,</span>
@@ -13,6 +8,11 @@
       </h1>
       <p class="eyebrow">Java Full-Stack Engineer | Cognitive Psychology | Data Science</p>
       <a href="#projects" class="btn">Explore My Work</a>
+    </div>
+    <div class="hero__photo" appReveal>
+      <div class="hero__frame">
+        <img [src]="profileImage" alt="Shubham Thombare" width="720" height="900" fetchpriority="high">
+      </div>
     </div>
   </div>
 </section>
