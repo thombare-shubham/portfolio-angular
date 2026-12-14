@@ -1,0 +1,11 @@
+<div class="marquee">
+  <div class="marquee__track">
+    <ul class="marquee__list" aria-label="Core technologies">
+      <li *ngFor="let item of items" class="marquee__item">{{ item }}</li>
+    </ul>
+    <!-- Duplicate for a seamless loop; hidden from assistive tech. -->
+    <ul class="marquee__list" aria-hidden="true">
+      <li *ngFor="let item of items" class="marquee__item">{{ item }}</li>
+    </ul>
+  </div>
+</div>

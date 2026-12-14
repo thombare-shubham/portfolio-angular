@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { NavigationComponent } from './components/navigation/navigation.component';
 import { HeroComponent } from './components/hero/hero.component';
+import { MarqueeComponent } from './components/marquee/marquee.component';
 import { AboutComponent } from './components/about/about.component';
 import { ProjectsComponent } from './components/projects/projects.component';
 import { AwardsComponent } from './components/awards/awards.component';
@@ -15,6 +16,7 @@ import { FooterComponent } from './components/footer/footer.component';
     CommonModule,
     NavigationComponent,
     HeroComponent,
+    MarqueeComponent,
     AboutComponent,
     ProjectsComponent,
     AwardsComponent,
