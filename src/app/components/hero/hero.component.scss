@@ -27,6 +27,86 @@
     height: 100%;
     object-fit: cover;
     object-position: 50% 15%;
+    // Monochrome by default; colour is revealed on hover (desktop) or once after load (touch).
+    filter: grayscale(1) contrast(1.1) brightness(.9);
+    transition: filter .8s var(--ease);
+  }
+
+  // Dark-green tint over the monochrome photo, keeping its light and shade.
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--c-green-dark);
+    mix-blend-mode: color;
+    opacity: .6;
+    transition: opacity .8s var(--ease);
+    pointer-events: none;
+  }
+}
+
+// Let the pointer reach the photo through the empty part of the content layer.
+.hero__content {
+  pointer-events: none;
+}
+
+.hero__text {
+  pointer-events: auto;
+}
+
+@media (hover: hover) {
+  .hero__media:hover {
+    img {
+      filter: none;
+    }
+
+    &::after {
+      opacity: 0;
+    }
+  }
+}
+
+// No hover on touch screens: reveal the colour once, shortly after the page loads.
+@media (hover: none) {
+  .hero__media {
+    img {
+      animation: hero-colour-img 1.4s var(--ease) .9s forwards;
+    }
+
+    &::after {
+      animation: hero-colour-tint 1.4s var(--ease) .9s forwards;
+    }
+  }
+}
+
+@keyframes hero-colour-img {
+  to {
+    filter: none;
+  }
+}
+
+@keyframes hero-colour-tint {
+  to {
+    opacity: 0;
+  }
+}
+
+// Reduced motion: no fades; touch screens simply show the colour photo.
+@media (prefers-reduced-motion: reduce) {
+  .hero__media img,
+  .hero__media::after {
+    transition: none;
+    animation: none;
+  }
+}
+
+@media (hover: none) and (prefers-reduced-motion: reduce) {
+  .hero__media img {
+    filter: none;
+  }
+
+  .hero__media::after {
+    opacity: 0;
   }
 }
 
